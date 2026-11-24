@@ -98,7 +98,6 @@ Effets fréquents : Sensation d'apaisement, bonne humeur, concentration, créati
                 description: `Rainbow Sherbet est une variété remarquablement savoureuse avec des notes de sucre et de fruits. Fumer du Rainbow Sherbet vous fera vous sentir détendu, mais suffisamment concentré pour faire quelque chose de créatif ou d'inspirant. Fumer du sorbet arc-en-ciel en grande quantité changera cet effet et transformera votre expérience en une euphorie lourde. Les patients de marijuana médicale choisissent Rainbow Sherbet pour ses qualités de soulagement de la douleur.`,
                 tarifs: [
                     { weight: '10g', price: 100.00 },
-                    { weight: '25g', price: 210.00 },
                 ]
             },
             {
@@ -116,7 +115,6 @@ Pure Michigan présente un profil d'arôme et de saveur de fruits d'arbre, de ci
 Si vous avez fumé, tamponné ou consommé du Pure Michigan, parlez-nous de votre expérience en laissant un avis de souche.`,
                 tarifs: [
                     { weight: '10g', price: 100.00 },
-                    { weight: '25g', price: 210.00 },
                 ]
             },
             /* {
