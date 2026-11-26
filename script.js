@@ -27,6 +27,11 @@ document.addEventListener('DOMContentLoaded', function () {
                 loader.classList.remove('active');
                 // Affiche la page Home par défaut
                 document.getElementById('page-home').classList.add('active');
+
+                // Popup d'accueil affichée juste après le chargement
+                setTimeout(() => {
+                    showEntryWelcomeModal();
+                }, 300);
             }, 500); // Attend la fin du fondu
         }
     }, 2600); // 2600ms = 2.5s d'animation + 0.1s de délai
@@ -833,124 +838,6 @@ Malgré son effet puissant,🔥Chantilly ne crée pas de lourdeur, mais plutôt 
                     { weight: '10g', price: 400.00 },
                 ]
             },
-           /*  {
-                id: 'COLOMBIENNE 🇨🇴',
-                flag: '🇨🇴',
-                name: 'COLOMBIENNE 🇨🇴',
-                farm: 'No Farm',
-                promoEligible: true,
-                type: 'Hash',
-                image: 'ProductCL.png',
-                 videos: ['VideoCL.mp4','VideoCL2.mp4'],
-                description: '',
-                tarifs: [
-                    { weight: '1g', price: 60.00 },
-                    { weight: '2g', price: 100.00 },
-                    { weight: '5g + 1g offert 🎁', price: 250.00 },
-                ]
-            }, */
-            /* {
-                id: 'Guatemala 🇬🇹',
-                flag: '🇬🇹',
-                name: 'Guatemala 🇬🇹',
-                farm: 'No Farm',
-                promoEligible: true,
-                type: 'Hash',
-                image: 'ProductGA.jpg',
-                video: 'VideoGA.mp4',
-                description: '',
-                tarifs: [
-                    { weight: '1g', price: 70.00 },
-                    { weight: '2g', price: 120.00 },
-                    { weight: '5g', price: 250.00 },
-                    { weight: '10g', price: 450.00 }
-                ]
-            },
-            {
-                id: 'Mexicaine 🇲🇽',
-                flag: '🇲🇽',
-                name: 'Mexicaine 🇲🇽',
-                farm: 'No Farm',
-                promoEligible: true,
-                type: 'Hash',
-                image: 'ProductMX.jpg',
-                images: ['ProductMX.jpg','ProductMX2.jpg'],
-                video: 'VideoMX.mp4',
-                description: '',
-                tarifs: [
-                    { weight: '1g', price: 80.00 },
-                    { weight: '2g', price: 150.00 },
-                    { weight: '5g', price: 350.00 },
-                    { weight: '10g', price: 500.00 }
-                ]
-            }, */
-           /*  {
-                id: 'Diesel 2 ⛽',
-                flag: '🇨🇴',
-                name: 'Diesel 2 ⛽',
-                farm: 'No Farm',
-                promoEligible: true,
-                type: 'Hash',
-                image: 'ProductD2.jpg',
-                video: 'VideoD2.mp4',
-                description: '',
-                tarifs: [
-                    { weight: '1g', price: 80.00 },
-                    { weight: '2g', price: 160.00 },
-                    { weight: '5g', price: 350.00 },
-                    { weight: '10g', price: 500.00 }
-                ]
-            },
-            {
-                id: 'Colombienne',
-                flag: '🇨🇴',
-                name: 'Colombienne 🇨🇴',
-                farm: 'No Farm',
-                promoEligible: true,
-                type: 'Hash',
-                image: 'ProductCo.jpg',
-                images:['ProductCO2.jpg'],
-                video: 'VideoCo.mp4',
-                description: '',
-                tarifs: [
-                    { weight: '1g', price: 70.00 },
-                    { weight: '2g', price: 120.00 },
-                    { weight: '5g', price: 250.00 },
-                    { weight: '10g', price: 450.00 }
-                ]
-            }, */
-            /* {
-                id: 'Le Loup 🐺',
-                flag: '🇨🇴',
-                name: 'Le Loup 🐺',
-                farm: 'No Farm',
-                promoEligible: true,
-                type: 'Hash',
-                image: 'ProductLou.jpg',
-                images: ['ProductLou1.jpg'],
-                video: 'VideoLou.mp4',
-                description: '',
-                tarifs: [
-                    { weight: '2g', price: 160.00 },
-                    { weight: '5g', price: 350.00 },
-                    { weight: '10g', price: 500.00 }
-                ]
-            },
-            {
-                id: 'Bolivienne',
-                flag: '🇧🇴',
-                name: 'Bolivienne 🇧🇴',
-                farm: 'No Farm',
-                promoEligible: true,
-                type: 'Hash',
-                image: 'ProductBo.png',
-                video: 'VideoBo.mp4',
-                description: '',
-                tarifs: [
-                    { weight: '1g', price: 70.00 },
-                    { weight: '2g', price: 120.00 },
-                ]
-            } */
         ]
     },
 
@@ -1561,6 +1448,34 @@ Malgré son effet puissant,🔥Chantilly ne crée pas de lourdeur, mais plutôt 
         searchFilter.addEventListener('input', (e) => { currentFilters.searchTerm = e.target.value; renderHomePage(); });
         qualityFilter.addEventListener('change', (e) => { currentFilters.quality = e.target.value; renderHomePage(); });
         farmFilter.addEventListener('change', (e) => { currentFilters.farm = e.target.value; renderHomePage(); });
+    }
+
+    // --- POPUP D'ACCUEIL ---
+    function showEntryWelcomeModal() {
+        const modal = document.getElementById('entry-welcome-modal');
+        if (!modal) return;
+        modal.classList.add('show');
+        modal.setAttribute('aria-hidden', 'false');
+    }
+
+    function hideEntryWelcomeModal() {
+        const modal = document.getElementById('entry-welcome-modal');
+        if (!modal) return;
+        modal.classList.remove('show');
+        modal.setAttribute('aria-hidden', 'true');
+    }
+
+    const entryWelcomeModal = document.getElementById('entry-welcome-modal');
+    const entryWelcomeClose = document.getElementById('entry-welcome-close');
+
+    if (entryWelcomeClose) {
+        entryWelcomeClose.addEventListener('click', hideEntryWelcomeModal);
+    }
+
+    if (entryWelcomeModal) {
+        entryWelcomeModal.addEventListener('click', (event) => {
+            if (event.target === entryWelcomeModal) hideEntryWelcomeModal();
+        });
     }
 
     let notificationTimeout;

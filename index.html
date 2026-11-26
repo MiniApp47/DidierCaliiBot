@@ -7,7 +7,7 @@
     <title>DidierCali</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,700&family=Montserrat:wght@500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
     <script src="https://telegram.org/js/telegram-web-app.js"></script>
     <style>
       :root {
@@ -676,6 +676,162 @@
             color: var(--hint-color);
             opacity: 0.6;
             cursor: not-allowed;
+        }
+
+        /* --- POPUP D'ACCUEIL VISIBLE --- */
+        #entry-welcome-modal {
+            position: fixed;
+            inset: 0;
+            z-index: 1000;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            padding: 14vh 18px 24px;
+            box-sizing: border-box;
+            background: rgba(0, 0, 0, 0.62);
+            backdrop-filter: blur(7px);
+            -webkit-backdrop-filter: blur(7px);
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transition: opacity 0.28s ease, visibility 0.28s ease;
+        }
+
+        #entry-welcome-modal.show {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+        }
+
+        .entry-welcome-card {
+            position: relative;
+            width: min(92vw, 430px);
+            padding: 26px 22px 24px;
+            box-sizing: border-box;
+            overflow: hidden;
+            border-radius: 27px;
+            border: 2px solid #d17d00;
+            background:
+                radial-gradient(circle at 88% 5%, rgba(183, 19, 255, 0.30), transparent 34%),
+                radial-gradient(circle at 10% 100%, rgba(209, 125, 0, 0.28), transparent 42%),
+                linear-gradient(145deg, rgba(28, 28, 29, 0.98), rgba(44, 44, 46, 0.98));
+            box-shadow:
+                0 0 0 1px rgba(183, 19, 255, 0.45),
+                0 18px 55px rgba(0, 0, 0, 0.55),
+                0 0 28px rgba(209, 125, 0, 0.22);
+            transform: translateY(-18px) scale(0.96);
+            transition: transform 0.32s cubic-bezier(.2,.8,.2,1);
+        }
+
+        #entry-welcome-modal.show .entry-welcome-card {
+            transform: translateY(0) scale(1);
+        }
+
+        .entry-welcome-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #d17d00, #b713ff, #2b00c7, #d17d00);
+        }
+
+        .entry-welcome-close {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            width: 42px;
+            height: 42px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            border: 1px solid rgba(255,255,255,0.40);
+            background: rgba(0,0,0,0.30);
+            color: #fff;
+            font-size: 25px;
+            line-height: 1;
+            cursor: pointer;
+            z-index: 2;
+        }
+
+        .entry-welcome-kicker {
+            padding-right: 52px;
+            font-family: 'Cinzel Decorative', Copperplate, fantasy;
+            font-size: clamp(0.82rem, 3.5vw, 1rem);
+            font-weight: 900;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            background: linear-gradient(90deg, #ffd36a 0%, #f1a43b 38%, #d17d00 62%, #b713ff 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 0 18px rgba(209, 125, 0, 0.22);
+        }
+
+        .entry-welcome-title {
+            margin: 20px 0 10px;
+            font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+            font-size: clamp(2.15rem, 9.5vw, 3.15rem);
+            font-weight: 700;
+            font-style: italic;
+            line-height: 0.95;
+            text-align: center;
+            letter-spacing: 0.2px;
+            background: linear-gradient(180deg, #ffffff 0%, #f5e8ff 48%, #dba8ff 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            filter: drop-shadow(0 3px 8px rgba(0,0,0,0.55));
+            text-shadow: 0 0 22px rgba(183, 19, 255, 0.18);
+        }
+
+        .entry-welcome-title::after {
+            content: '';
+            display: block;
+            width: 72px;
+            height: 2px;
+            margin: 14px auto 0;
+            border-radius: 999px;
+            background: linear-gradient(90deg, transparent, #d17d00, #b713ff, transparent);
+            box-shadow: 0 0 12px rgba(183, 19, 255, 0.45);
+        }
+
+        .entry-welcome-text {
+            margin: 0 auto;
+            max-width: 330px;
+            color: #f7f3fa;
+            font-family: 'Montserrat', 'Roboto', sans-serif;
+            font-size: clamp(0.98rem, 4.2vw, 1.18rem);
+            font-weight: 700;
+            line-height: 1.45;
+            letter-spacing: 0.15px;
+            text-align: center;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.55);
+        }
+
+        .entry-welcome-text::first-line {
+            color: #ffffff;
+            font-weight: 800;
+        }
+
+        .entry-welcome-sparkle {
+            display: inline-block;
+            color: #ffd36a;
+            font-size: 1.2em;
+            text-shadow: 0 0 10px rgba(209, 125, 0, 0.9), 0 0 20px rgba(183, 19, 255, 0.35);
+            animation: welcomeSparkle 1.8s ease-in-out infinite;
+        }
+
+        @keyframes welcomeSparkle {
+            0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.9; }
+            50% { transform: scale(1.16) rotate(5deg); opacity: 1; }
+        }
+
+        @media (max-width: 380px) {
+            #entry-welcome-modal { padding-top: 11vh; }
+            .entry-welcome-card { padding: 24px 18px 22px; }
         }
 
         /* --- Notification Toast --- */
@@ -1503,6 +1659,16 @@
             </svg>
             <p style="margin: inherit;"> AVIS </p>
         </button>
+    </div>
+
+    <div id="entry-welcome-modal" aria-hidden="true">
+        <div class="entry-welcome-card" role="dialog" aria-modal="true" aria-labelledby="entry-welcome-title">
+            <button id="entry-welcome-close" class="entry-welcome-close" type="button" aria-label="Fermer">×</button>
+            <div class="entry-welcome-kicker">🎁 BIENVENUE</div>
+            <h2 id="entry-welcome-title" class="entry-welcome-title">Bienvenue chez DidierCali</h2>
+            <p class="entry-welcome-text">Offre première commande <span class="entry-welcome-sparkle">🎁</span></p>
+            <p class="entry-welcome-text">Un pack d’Échantillon de toute les variétés du menu offerte <span class="entry-welcome-sparkle">✨</span></p>
+        </div>
     </div>
 
     <div id="notification-toast"></div>
