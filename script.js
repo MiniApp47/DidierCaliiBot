@@ -497,6 +497,22 @@ Malgré son effet puissant,🔥Chantilly ne crée pas de lourdeur, mais plutôt 
         image: 'CategMousseux.png', 
         products: [
               {
+                id: '🧽 JAUNE',
+                flag: '🇲🇦',
+                name: '🧽 JAUNE',
+                farm: 'DidierSelection 🗽',
+                promoEligible: true,
+                type: 'Hash',
+                image: 'ProductJ.png',
+                video:'VideoJ.mp4',
+                description: '',
+                tarifs: [
+                    { weight: '20g', price: 100.00 },
+                    { weight: '50g', price: 200.00 },
+                    { weight: '100g', price: 350.00 }
+                ]
+            },
+              {
                 id: 'MOUSSTRUEUX 🎃',
                 flag: '🇲🇦',
                 name: 'MOUSSTRUEUX 🎃',
@@ -513,7 +529,7 @@ Malgré son effet puissant,🔥Chantilly ne crée pas de lourdeur, mais plutôt 
                     { weight: '100g', price: 350.00 }
                 ]
             },
-             {
+           /*   {
                 id: 'PABLO ESCOBAR 🇨🇴',
                 flag: '🇲🇦',
                 name: 'PABLO ESCOBAR 🇨🇴',
@@ -528,7 +544,7 @@ Malgré son effet puissant,🔥Chantilly ne crée pas de lourdeur, mais plutôt 
                     { weight: '50g', price: 200.00 },
                     { weight: '100g', price: 350.00 }
                 ]
-            },/*
+            } */,/*
             {
                 id: 'PRINGLES 🍟',
                 flag: '🇲🇦',
