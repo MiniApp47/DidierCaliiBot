@@ -74,6 +74,25 @@ const appData = [
         image: 'CategCali.png', 
         products: [
             {
+                id: 'JENNY KUSH 🇺🇸',
+                flag: '🇺🇸',
+                name: 'JENNY KUSH 🇺🇸',
+                farm: 'DidierSelection 🗽',
+                promoEligible: true,
+                type: 'Weed',
+                image: 'ProductJK.jpg',
+                video: 'VideoJK.mp4',
+                description: `Jenny Kush est une variété de cannabis hybride nommée à la mémoire de Jenny Monson, une militante du cannabis décédée en 2013. 
+La souche a été élevée à l'origine par Rare Dankness Seeds, tous les bénéfices allant à la Fondation Jenny Kush, un organisme de bienfaisance créé pour aider à soutenir ses enfants. 
+Cet hybride se présente avec un doux arôme terreux coupé avec la douceur piquante des agrumes et du citron. 
+donnant à cette variété un équilibre d'effets sativa et indica. 
+Offrant une relaxation apaisante avec une explosion édifiante, Jenny Kush convient à toute heure de la journée.`,
+                tarifs: [
+                    { weight: '10g', price: 100.00 },
+                    { weight: '25g', price: 210.00 },
+                ]
+            },
+            {
                 id: 'ORANGE BERRY 🍊',
                 flag: '🇺🇸',
                 name: 'ORANGE BERRY 🍊',
@@ -91,7 +110,7 @@ Effets fréquents : Sensation d'apaisement, bonne humeur, concentration, créati
                     { weight: '10g', price: 100.00 },
                 ]
             },
-            {
+           /*  {
                 id: 'RAINBOW SHERBET 🌈 ',
                 flag: '🇺🇸',
                 name: 'RAINBOW SHERBET 🌈',
@@ -104,8 +123,8 @@ Effets fréquents : Sensation d'apaisement, bonne humeur, concentration, créati
                 tarifs: [
                     { weight: '10g', price: 100.00 },
                 ]
-            },
-            {
+            }, */
+           /*  {
                 id: 'PURE MICHIGAN 🏔️🌲 ',
                 flag: '🇺🇸',
                 name: 'PURE MICHIGAN 🏔️🌲',
@@ -121,7 +140,7 @@ Si vous avez fumé, tamponné ou consommé du Pure Michigan, parlez-nous de votr
                 tarifs: [
                     { weight: '10g', price: 100.00 },
                 ]
-            },
+            }, */
             /* {
                 id: 'BLUE LOBSTER🦞 ',
                 flag: '🇺🇸',
