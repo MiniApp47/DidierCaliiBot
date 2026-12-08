@@ -62,8 +62,6 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     ];
 
-    // --- DONNÉES DE L'APPLICATION (DIDIERCALI) ---
-// --- DONNÉES DE L'APPLICATION (DIDIERCALI) ---
 const appData = [
     // 1. WEED CALIFORNIENNE 🇺🇸
     {
@@ -563,7 +561,7 @@ Malgré son effet puissant,🔥Chantilly ne crée pas de lourdeur, mais plutôt 
                     { weight: '50g', price: 200.00 },
                     { weight: '100g', price: 350.00 }
                 ]
-            } */,/*
+            } *//*
             {
                 id: 'PRINGLES 🍟',
                 flag: '🇲🇦',
@@ -829,50 +827,6 @@ Malgré son effet puissant,🔥Chantilly ne crée pas de lourdeur, mais plutôt 
                     { weight: '1 Unité', price: 75.00 }
                 ]
             } */
-        ]
-    },
-     // 4. COCA 
-    {
-        id: 'ZIP',
-        name: '☃️ ZIP',
-        type: 'ZIP',
-        quality: '☃️ ZIP',
-        image: 'CategZip.png', 
-        products: [
-             {
-                id: 'COLOMBIENNE 2 🇨🇴',
-                flag: '🇨🇴',
-                name: 'COLOMBIENNE 🇨🇴',
-                farm: 'No Farm',
-                promoEligible: true,
-                type: 'Hash',
-                image: 'ProductCL2.png',
-                video: 'VideoCL22.mp4',
-                description: '',
-                tarifs: [
-                    { weight: '1g', price: 70.00 },
-                    { weight: '2g', price: 120.00 },
-                    { weight: '5g', price: 250.00 },
-                ]
-            },
-            {
-                id: 'Péruvienne 🇵🇪',
-                flag: '🇵🇪',
-                name: 'Péruvienne 🇵🇪',
-                farm: 'No Farm',
-                promoEligible: true,
-                type: 'Hash',
-                image: 'ProductTCC.jpg',
-                images: ['ProductTCC.jpg','ProductTCC2.jpg'],
-                video: 'VideoTC.mp4',
-                description: '',
-                tarifs: [
-                    { weight: '1g', price: 50.00 },
-                    { weight: '2g', price: 90.00 },
-                    { weight: '5g', price: 210.00 },
-                    { weight: '10g', price: 400.00 },
-                ]
-            },
         ]
     },
 
