@@ -532,6 +532,22 @@ Malgré son effet puissant,🔥Chantilly ne crée pas de lourdeur, mais plutôt 
         image: 'CategMousseux.png', 
         products: [
               {
+                id: '🧽 LAMOUSSE 2026',
+                flag: '🇲🇦',
+                name: '🧽 LAMOUSSE 2026',
+                farm: 'DidierSelection 🗽',
+                promoEligible: true,
+                type: 'Hash',
+                image: 'Product26.png',
+                video:'Video26.mp4',
+                description: '',
+                tarifs: [
+                    { weight: '20g', price: 100.00 },
+                    { weight: '50g', price: 200.00 },
+                    { weight: '100g', price: 350.00 }
+                ]
+            },
+              {
                 id: '🧽 JAUNE',
                 flag: '🇲🇦',
                 name: '🧽 JAUNE',
