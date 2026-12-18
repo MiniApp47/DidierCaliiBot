@@ -653,6 +653,20 @@ Malgré son effet puissant,🔥Chantilly ne crée pas de lourdeur, mais plutôt 
         quality: '💎 Filtré',
         image: 'CategFiltre.png', 
         products: [
+            {
+                id: 'BODE G4',
+                flag: '🇲🇦',
+                name: 'BODE G4 💎',
+                farm: 'DidierSelection 🗽',
+                promoEligible: true,
+                type: 'Filtre',
+                image: 'ProductG4.png',
+                video: 'VideoG4.mp4',
+                description: '',
+                tarifs: [
+                    { weight: '10g', price: 100.00 },
+                ]
+            },
             /* {
                 id: 'MANGO',
                 flag: '🇲🇦',
